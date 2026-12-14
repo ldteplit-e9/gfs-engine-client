@@ -1,0 +1,1 @@
+{"client_id": "https://ldteplit-e9.github.io/gfs-engine-client/t3.json", "client_name": "GrayHawk Financial Services engine", "client_uri": "https://ldteplit-e9.github.io", "redirect_uris": ["https://ldteplit-e9.github.io/gfs-engine-client/callback.html"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
